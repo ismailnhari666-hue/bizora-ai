@@ -282,8 +282,8 @@ function subState(){
  return {status:"expired",days:0,expired:true};
 }
 // Fill these in once you decide them. Empty values are hidden from customers.
-const PLAN_PRICE_MAD=0;            // monthly price in MAD, e.g. 99
-const PAYMENT_INFO={rib:"",holder:"",cashplus:"",note:""};
+const PLAN_PRICE_MAD=99;           // monthly price in MAD
+const PAYMENT_INFO={rib:"",holder:"",cashplus:"",note:"طرق الأداء: تحويل بنكي، Cash Plus / Wafacash، أو نقداً. تواصل معنا فواتساب وغادي نعطيوك المعلومات."};
 function paymentInfoHtml(){
  const rows=[];
  if(PLAN_PRICE_MAD)rows.push("الثمن: "+PLAN_PRICE_MAD+" درهم فالشهر");

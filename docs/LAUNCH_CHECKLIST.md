@@ -11,7 +11,7 @@
 - [ ] بدّل أسرار الدوال (`WHATSAPP_*`) فـSupabase > Edge Functions > Secrets.
 
 ## 3. فـ`app.js` (أعلى الملف / قرب `BILLING_WHATSAPP`)
-- [ ] `PLAN_PRICE_MAD` = ثمن الاشتراك الشهري.
+- [x] `PLAN_PRICE_MAD` = 99 درهم (تدار).
 - [ ] `PAYMENT_INFO` = RIB، اسم المستفيد، Cash Plus، ملاحظة.
 
 ## 4. القانون
